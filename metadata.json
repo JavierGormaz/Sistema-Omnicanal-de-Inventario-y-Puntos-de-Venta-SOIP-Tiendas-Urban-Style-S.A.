@@ -1,0 +1,8 @@
+{
+  "name": "Remix URBAN STYLE — Sistema Omnicanal SOIP",
+  "description": "Prototipo académico del Sistema Omnicanal de Inventario y Puntos de Venta (SOIP) de Tiendas Urban Style S.A.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
